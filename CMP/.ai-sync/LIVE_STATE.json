@@ -11923,5 +11923,18 @@
     "mechanismConfirmed": false,
     "zipUploaded": true,
     "next": "verify mesh/PAR/axis/metadata, eDensity/Auger and boundary lateral flux, retain all data"
+  },
+  "projectBFinalExtraction20261204": {
+    "status": "OBSERVED_USER_TERMINAL_PASS",
+    "nodes": 10,
+    "rawRegionRows": 240,
+    "j40Rows": 120,
+    "profiles": 280,
+    "missingFields": 0,
+    "zip": "/users/student/team3/CMP_B_FINAL_J40.zcjygb1v/CMP_B_FINAL_J40.zip",
+    "zipUploaded": false,
+    "mechanismConfirmed": false,
+    "next": "Upload ZIP, audit actual profiles, geometry, units, mesh/PAR and combine prior J40 analysis",
+    "worker": "unconfirmed/common"
   }
 }

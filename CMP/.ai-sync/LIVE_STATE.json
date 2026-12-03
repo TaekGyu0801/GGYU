@@ -11668,5 +11668,16 @@
     "mechanismVerifiedInCMP": false,
     "iqeOptimumVerified": false,
     "next": "Matched current ON/OFF IQE, edge/center hole/current, valence band and edge-local recombination; test not force agreement"
+  },
+  "projectBIQEInventory20261204": {
+    "status": "OBSERVED_N6_PLT_TERMINAL_ONLY_BIAS_TDRS_PRESENT",
+    "path": "/users/student/team3/JSB/CMP_3V/CMP_B_5nm_3V",
+    "pairedConditions": 20,
+    "n6BiasTdrCount": 15,
+    "n6CurveTraceFinished": true,
+    "n6AreaFactor": 1,
+    "pltRecombination": false,
+    "iqeExtracted": false,
+    "next": "gtree mapping; snapshot time audit; svisual batch integrate_field smoke test"
   }
 }

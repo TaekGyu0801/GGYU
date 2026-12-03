@@ -11936,5 +11936,72 @@
     "mechanismConfirmed": false,
     "next": "Upload ZIP, audit actual profiles, geometry, units, mesh/PAR and combine prior J40 analysis",
     "worker": "unconfirmed/common"
+  },
+  "projectBFinalAudit20261204": {
+    "status": "DERIVED_ACTUAL_UPLOADED_ZIP_MESH_SENSITIVITY_UNRESOLVED",
+    "qbNm": [
+      6,
+      6.8,
+      7,
+      7.5,
+      7.9
+    ],
+    "rawRows": 240,
+    "J40Rows": 120,
+    "profiles": 280,
+    "profileRows": 51780,
+    "separatorRows": 72,
+    "parSameHash": true,
+    "ON": {
+      "radPct": [
+        41.945,
+        55.374,
+        47.937,
+        49.094,
+        50.621
+      ],
+      "srhPct": [
+        44.482,
+        18.191,
+        39.649,
+        35.85,
+        26.731
+      ],
+      "augerPct": [
+        3.854,
+        5.586,
+        4.649,
+        4.969,
+        5.278
+      ],
+      "eGapPct": [
+        9.432,
+        20.437,
+        7.453,
+        9.743,
+        16.943
+      ],
+      "outwardHoleLine_A_cm2_um": [
+        36.401,
+        79.115,
+        28.836,
+        37.505,
+        65.483
+      ],
+      "pSideElectronPct": [
+        0.05252,
+        0.0519,
+        0.02944,
+        0.03193,
+        0.04225
+      ]
+    },
+    "meshConverged": false,
+    "centerQWSampleCount": [
+      3,
+      4
+    ],
+    "mechanismConfirmed": false,
+    "next": "Mesh sensitivity of representative 6.8 and 7.9 with finer vertical MQW resolution before firm physical optimum; otherwise conditional reporting"
   }
 }

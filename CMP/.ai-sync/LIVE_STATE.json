@@ -11793,5 +11793,30 @@
       "pp_des.cmd"
     ],
     "iqeComputed": false
+  },
+  "projectBMatchedIQE20261204": {
+    "status": "DERIVED_CONDITIONAL_2D_MATCHED_J",
+    "files": 42,
+    "rows": 320,
+    "bestObservedQbNm": 6.8,
+    "comparisonJ": [
+      10,
+      40,
+      100
+    ],
+    "bestOnIQE": [
+      38.8701,
+      55.374,
+      62.8378
+    ],
+    "j40BestDamagePenaltyQbNm": 7,
+    "j40PenaltyPctPoint": {
+      "qb6p8": 14.3455,
+      "qb7": 4.3076,
+      "qb7p9": 10.7516
+    },
+    "mechanismConfirmed": false,
+    "baseline8Paired": false,
+    "next": "matched J40 representative 6.8/7/7.9 sidewall eGap and lateral hole current; verify mesh/TD R metadata"
   }
 }

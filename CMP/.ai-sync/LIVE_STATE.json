@@ -11760,5 +11760,16 @@
     "unit": "s^-1 um^-1",
     "fullBatchExtracted": false,
     "next": "Extract existing paired 20-node TDR Rrad and area; package PLT, pp, audit; compute conditional injection IQE matched J"
+  },
+  "projectBBulkRadiativeExtraction20261204": {
+    "status": "OBSERVED_320_ROWS_NO_NA",
+    "nodes": 20,
+    "rowsPerNode": 16,
+    "rows": 320,
+    "explicitNA": 0,
+    "zip": "/users/student/team3/CMP_B_IQE_FULL.U8ux7R/CMP_B_IQE_DATA.zip",
+    "zipUploaded": false,
+    "iqeComputed": false,
+    "next": "Upload archive; validate actual raw, PLT, pp, audit and matched-J IQE"
   }
 }

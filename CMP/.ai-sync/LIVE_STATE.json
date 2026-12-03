@@ -11771,5 +11771,27 @@
     "zipUploaded": false,
     "iqeComputed": false,
     "next": "Upload archive; validate actual raw, PLT, pp, audit and matched-J IQE"
+  },
+  "projectBPLTAudit20261204": {
+    "status": "OBSERVED_20_PLT_PARSED",
+    "files": 20,
+    "finalV": 5,
+    "anodeDisplacementZero": true,
+    "allNominalBiasPointsPresent": true,
+    "conditionalCommonJ": [
+      4.16205633880759,
+      24557.291475547998
+    ],
+    "targetsCommon": [
+      10,
+      40,
+      100
+    ],
+    "pending": [
+      "raw.csv",
+      "audit.txt",
+      "pp_des.cmd"
+    ],
+    "iqeComputed": false
   }
 }

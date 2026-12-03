@@ -11855,5 +11855,19 @@
     "baseline8Paired": false,
     "next": "Reuse successful SVisual batch on nearest bracketing TDRs; regionwise eGap, Rrad, SRH, hDensity, signed hCurrentDensity-Y; no SDevice rerun",
     "worker": "unconfirmed/common"
+  },
+  "projectBMechanismExtraction20261204": {
+    "status": "OBSERVED_USER_TERMINAL_PASS",
+    "nodes": 10,
+    "expectedRawRows": 240,
+    "validRawRows": 240,
+    "j40RegionRows": 120,
+    "failedNodes": [],
+    "missingKeys": [],
+    "zip": "/users/student/team3/CMP_B_MECH_J40.3rthgyww/CMP_B_MECH_J40.zip",
+    "zipUploaded": false,
+    "mechanismConfirmed": false,
+    "next": "Upload ZIP and independently audit and compare all five matched-J conditions",
+    "worker": "unconfirmed/common"
   }
 }

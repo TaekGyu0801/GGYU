@@ -11869,5 +11869,59 @@
     "mechanismConfirmed": false,
     "next": "Upload ZIP and independently audit and compare all five matched-J conditions",
     "worker": "unconfirmed/common"
+  },
+  "projectBMechanismAudit20261204": {
+    "status": "DERIVED_FROM_UPLOADED_ZIP",
+    "qbNm": [
+      6,
+      6.8,
+      7,
+      7.5,
+      7.9
+    ],
+    "rawRows": 240,
+    "J40Rows": 120,
+    "iqeReproduced": true,
+    "interpolation": "normalize recombination rate by J at endpoints, logJ interpolate and scale to J40; density and signed current regional means direct logJ",
+    "ON": {
+      "rad_1e13": [
+        1.047197,
+        1.382468,
+        1.196785,
+        1.225674,
+        1.2638
+      ],
+      "srh_1e12": [
+        11.10543,
+        4.541621,
+        9.898681,
+        8.950399,
+        6.673709
+      ],
+      "edgeEGap_1e12": [
+        2.354756,
+        5.102275,
+        1.860756,
+        2.432514,
+        4.230011
+      ],
+      "edgeSRHRad": [
+        1.081715,
+        0.337513,
+        0.832635,
+        0.728086,
+        0.552586
+      ],
+      "outwardHoleMean_A_cm2": [
+        812.58,
+        1663.77,
+        624.29,
+        821.95,
+        1372.98
+      ]
+    },
+    "mechanismConfirmed": false,
+    "zipUploaded": true,
+    "next": "verify mesh/PAR/axis/metadata, eDensity/Auger and boundary lateral flux, retain all data"
   }
 }

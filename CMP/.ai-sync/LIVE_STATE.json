@@ -11679,5 +11679,73 @@
     "pltRecombination": false,
     "iqeExtracted": false,
     "next": "gtree mapping; snapshot time audit; svisual batch integrate_field smoke test"
+  },
+  "projectBIQENodeMapping20261204": {
+    "status": "OBSERVED_NODE_MAPPING_N6_FIELDS_NO_INTEGRALS",
+    "pairs": [
+      [
+        4.3,
+        430,
+        436
+      ],
+      [
+        6,
+        5,
+        6
+      ],
+      [
+        6.4,
+        290,
+        296
+      ],
+      [
+        6.7,
+        150,
+        156
+      ],
+      [
+        6.8,
+        220,
+        226
+      ],
+      [
+        7,
+        94,
+        100
+      ],
+      [
+        7.3,
+        304,
+        310
+      ],
+      [
+        7.4,
+        318,
+        324
+      ],
+      [
+        7.5,
+        108,
+        114
+      ],
+      [
+        7.9,
+        346,
+        352
+      ]
+    ],
+    "n6FinalV": 5,
+    "n6TdrFields": [
+      "RadiativeRecombination",
+      "srhRecombination",
+      "AugerRecombination",
+      "eGapStatesRecombination",
+      "hCurrentDensity-X",
+      "hCurrentDensity-Y",
+      "hDensity"
+    ],
+    "hGapSaved": false,
+    "iqeExtracted": false,
+    "next": "Local help integrate_field, explicit QW regions and file output test; audit remaining nodes"
   }
 }

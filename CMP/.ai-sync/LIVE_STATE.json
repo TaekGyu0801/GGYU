@@ -11654,5 +11654,19 @@
     "actual5VVerified": false,
     "iqeOptimumVerified": false,
     "next": "Verify logs and matched-J paired ON/OFF IQE and diagnostic recombination"
+  },
+  "projectBChang2020MechanismReview20261204": {
+    "status": "LITERATURE_REVIEW_PROPOSED_ANALYSIS",
+    "primaryDOI": "10.1186/s11671-020-03372-3",
+    "counterpointDOI": "10.1038/s41467-023-36773-w",
+    "comparisonJ_A_cm2": [
+      1,
+      10,
+      40,
+      100
+    ],
+    "mechanismVerifiedInCMP": false,
+    "iqeOptimumVerified": false,
+    "next": "Matched current ON/OFF IQE, edge/center hole/current, valence band and edge-local recombination; test not force agreement"
   }
 }

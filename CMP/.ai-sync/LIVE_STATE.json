@@ -12003,5 +12003,20 @@
     ],
     "mechanismConfirmed": false,
     "next": "Mesh sensitivity of representative 6.8 and 7.9 with finer vertical MQW resolution before firm physical optimum; otherwise conditional reporting"
+  },
+  "projectBPresentationDecision20261204": {
+    "status": "USER_CONFIRMED_DEFER_MESH_VALIDATION",
+    "meshConverged": false,
+    "newRun": false,
+    "representativeQbNm": [
+      6,
+      6.8,
+      7,
+      7.5,
+      7.9
+    ],
+    "retainAll10IQEPairs": true,
+    "next": "Prepare final presentation with measured-from-simulation results and explicit limitations; integrate prior deck if supplied",
+    "worker": "unconfirmed/common"
   }
 }

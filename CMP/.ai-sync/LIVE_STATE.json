@@ -11818,5 +11818,42 @@
     "mechanismConfirmed": false,
     "baseline8Paired": false,
     "next": "matched J40 representative 6.8/7/7.9 sidewall eGap and lateral hole current; verify mesh/TD R metadata"
+  },
+  "projectBRepresentativeFreeze20261204": {
+    "status": "USER_CONFIRMED_REPRESENTATIVE_MECHANISM_ANALYSIS",
+    "qbNm": [
+      6,
+      6.8,
+      7,
+      7.5,
+      7.9
+    ],
+    "pairs": [
+      [
+        5,
+        6
+      ],
+      [
+        220,
+        226
+      ],
+      [
+        94,
+        100
+      ],
+      [
+        108,
+        114
+      ],
+      [
+        346,
+        352
+      ]
+    ],
+    "J_A_cm2": 40,
+    "retainAll10IQEPairs": true,
+    "baseline8Paired": false,
+    "next": "Reuse successful SVisual batch on nearest bracketing TDRs; regionwise eGap, Rrad, SRH, hDensity, signed hCurrentDensity-Y; no SDevice rerun",
+    "worker": "unconfirmed/common"
   }
 }

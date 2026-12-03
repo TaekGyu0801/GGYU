@@ -11747,5 +11747,18 @@
     "hGapSaved": false,
     "iqeExtracted": false,
     "next": "Local help integrate_field, explicit QW regions and file output test; audit remaining nodes"
+  },
+  "projectBIQEIntegrationTest320261204": {
+    "status": "OBSERVED_PASS",
+    "node": 6,
+    "biasV": 5,
+    "rad": 9770910169600000,
+    "srh": 565650758342000,
+    "auger": 4573715114400000,
+    "eGap": 36852979120000,
+    "domainUm2": 0.119999945164,
+    "unit": "s^-1 um^-1",
+    "fullBatchExtracted": false,
+    "next": "Extract existing paired 20-node TDR Rrad and area; package PLT, pp, audit; compute conditional injection IQE matched J"
   }
 }
